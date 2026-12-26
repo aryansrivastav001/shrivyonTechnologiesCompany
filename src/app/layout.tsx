@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.shrivontechnologies.shop'),
   title: "Shrivyon | Best Web Development Company in India",
   description: "Shrivyon Technologies – Best web development company in India, offering professional website design and development services.",
   icons: {
